@@ -19,24 +19,46 @@ const projectEntries: Project[] = [
   {
     slug: "bjbc",
     name: "BJBC",
-    category: "Club management application",
-    stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
-    status: "In development",
+    category: "Badminton club website & admin dashboard",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Gemini API", "Cloudflare Pages"],
+    status: "Live",
+    url: "https://bjbc-club.pages.dev/",
+    linkLabel: "Visit BJBC",
     summary:
-      "I’m developing a mobile-first badminton club management application with member/admin access, session participation and timed waiting-list workflows using React, TypeScript, Supabase and PostgreSQL.",
-    role: "Application development & testing",
+      "I built an installable Progressive Web App (PWA) for a badminton club. Visitors can browse session recaps, players and photos, while admins manage attendance, costs and payments privately.",
+    role: "Full-stack development, AI integration & deployment",
     challenge:
-      "Manage club membership, badminton sessions and participation with clear access controls and fair waiting-list workflows, while protecting member records and preventing overbooking.",
+      "A club session produces two different records. Players want a recap they can share, while organisers need to keep attendance, individual fees and refunds private.",
     contributions: [
-      "Implemented authentication and member/admin access controls, session creation and publishing, participation voting and joining/withdrawal workflows.",
-      "Built waiting-list offers with 15-minute acceptance windows, automated expiry and queue promotion.",
-      "Added an in-app notification inbox for members.",
-      "Applied database access policies and transaction controls to protect member records and prevent overbooking.",
-      "Validated implemented workflows through automated database, integration and browser tests.",
+      "Built a public website for club news, session recaps, player profiles, friendly matches and photo galleries. Admins decide what to publish.",
+      "Created a private session log for attendance, court hire, shuttlecock costs, fees, payments and refunds. PostgreSQL access policies restrict private records to authorised users.",
+      "Integrated the Google Gemini LLM API through a Supabase Edge Function to draft admin summaries and WhatsApp updates in English and Bahasa Melayu. Only attendance and shuttlecock counts go to Gemini with the instructions.",
+      "Validated structured JSON responses and added a standard draft when the API is unavailable or reaches its quota. Admins can edit and copy the message before sharing it.",
     ],
     outcome:
-      "Core membership, session and waiting-list workflows have been implemented and tested. Development is ongoing.",
+      "Deployed BJBC on Cloudflare Pages and verified both languages with live Gemini responses using sample data. The built-in demo lets admins try the feature without creating a session.",
     agency: "Independent project · Oct 2026 - Present",
+  },
+  {
+    slug: "deskflow",
+    name: "DeskFlow",
+    category: "IT support ticket management",
+    stack: ["C#", ".NET 10", "ASP.NET Core", "Angular", "TypeScript", "Entity Framework Core", "SQL Server"],
+    status: "Learning project",
+    summary:
+      "I built DeskFlow to learn C# and .NET by taking an IT support ticket from the first report to resolution and staff confirmation.",
+    role: "Full-stack development & testing",
+    challenge:
+      "Staff need to follow their own requests without seeing other people’s tickets. Administrators need to share a queue without overwriting each other’s updates.",
+    contributions: [
+      "Connected an Angular interface to an ASP.NET Core Web API. Entity Framework Core maps tickets, comments and activity records to SQL Server.",
+      "Used ASP.NET Core Identity to separate staff and administrator access. The API filters tickets by owner before it returns search results or ticket details.",
+      "Built search, filters and pagination for the support queue. Administrators can change priorities and resolve tickets. Staff can confirm a fix or reopen a request with a reason.",
+      "Used SQL Server row versions to detect conflicting edits. Each status or priority change is saved in the same transaction as its history entry.",
+    ],
+    outcome:
+      "I deployed a working help desk where both sides can trace a request from its original reference number through every change, comment and resolution.",
+    agency: "Independent learning project",
   },
   {
     slug: "bearhauzz",
@@ -323,6 +345,7 @@ const projectEntries: Project[] = [
 ];
 const featuredSlugs = [
   "bjbc",
+  "deskflow",
   "bearhauzz",
   "campussphere",
   "mypath",
