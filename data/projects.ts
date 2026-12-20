@@ -254,6 +254,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: "cpm",
+    image: "/projects/cpm.webp",
     name: "Construction Professionals Malaysia",
     category: "Corporate website & mobile support",
     stack: ["WordPress", "Breakdance", "Flutter"],
@@ -278,6 +279,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: "mega-jati",
+    image: "/projects/mega-jati.webp",
     name: "Mega Jati Academy",
     category: "Website, content & mobile support",
     stack: ["Wix CMS", "Flutter", "Visual design"],
@@ -302,6 +304,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: "myelala",
+    image: "/projects/myelala.webp",
     name: "MyElala",
     category: "Shopify internship",
     stack: ["Shopify Liquid", "HTML", "CSS"],
@@ -324,6 +327,7 @@ const projectEntries: Project[] = [
   },
   {
     slug: "campussphere",
+    image: "/projects/campussphere.webp",
     name: "CampusSphere",
     category: "Student e-marketplace",
     stack: ["Laravel", "PHP", "MySQL"],

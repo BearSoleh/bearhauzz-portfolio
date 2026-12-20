@@ -1,74 +1,49 @@
 "use client";
 import { FiPlay, FiPause } from "react-icons/fi";
-
-
 import { useState } from "react";
+import { TbBrandCSharp } from "react-icons/tb";
+import { RiGeminiFill } from "react-icons/ri";
 import {
-  SiShopify,
-  SiFramer,
-  SiWordpress,
-  SiHtml5,
-  SiCss,
-  SiJavascript,
-  SiReact,
-  SiNextdotjs,
-  SiTypescript,
-  SiTailwindcss,
-  SiLaravel,
-  SiMysql,
-  SiGit,
-  SiPhp,
-  SiDocker,
+  SiAngular, SiCloudflare, SiDocker, SiDotnet, SiFlutter, SiFramer,
+  SiJavascript, SiLaravel, SiMysql, SiNextdotjs, SiPostgresql, SiReact,
+  SiShopify, SiSupabase, SiTypescript, SiWordpress,
 } from "react-icons/si";
+
 const skills = [
-  { name: "Shopify", Icon: SiShopify, color: "#658d36" },
-  { name: "Framer", Icon: SiFramer, color: "#171717" },
-  { name: "WordPress", Icon: SiWordpress, color: "#21759b" },
-  { name: "HTML5", Icon: SiHtml5, color: "#dc4c25" },
-  { name: "CSS3", Icon: SiCss, color: "#2862e9" },
-  { name: "JavaScript", Icon: SiJavascript, color: "#a58700" },
   { name: "React", Icon: SiReact, color: "#087ea4" },
-  { name: "Next.js", Icon: SiNextdotjs, color: "#171717" },
+  { name: "C#", Icon: TbBrandCSharp, color: "#69279c" },
+  { name: ".NET", Icon: SiDotnet, color: "#512bd4" },
+  { name: "Angular", Icon: SiAngular, color: "#d31449" },
+  { name: "Google Gemini", Icon: RiGeminiFill, color: "#3977df" },
   { name: "TypeScript", Icon: SiTypescript, color: "#3178c6" },
-  { name: "Tailwind CSS", Icon: SiTailwindcss, color: "#0891b2" },
+  { name: "Supabase", Icon: SiSupabase, color: "#23996c" },
+  { name: "PostgreSQL", Icon: SiPostgresql, color: "#336791" },
   { name: "Laravel", Icon: SiLaravel, color: "#ef4035" },
-  { name: "PHP", Icon: SiPhp, color: "#6879ac" },
+  { name: "Shopify", Icon: SiShopify, color: "#658d36" },
+  { name: "WordPress", Icon: SiWordpress, color: "#21759b" },
+  { name: "Next.js", Icon: SiNextdotjs, color: "#171717" },
+  { name: "Flutter", Icon: SiFlutter, color: "#078ac9" },
   { name: "MySQL", Icon: SiMysql, color: "#00758f" },
-  { name: "Git", Icon: SiGit, color: "#e84d31" },
   { name: "Docker", Icon: SiDocker, color: "#086dd7" },
+  { name: "Cloudflare", Icon: SiCloudflare, color: "#eb7219" },
+  { name: "Framer", Icon: SiFramer, color: "#171717" },
+  { name: "JavaScript", Icon: SiJavascript, color: "#a58700" },
 ];
 const skillGroups = [
-  {
-    title: "Programming",
-    description: "JavaScript, TypeScript, PHP, Python, HTML5, CSS3, SQL",
-  },
-  {
-    title: "Frontend",
-    description: "React, Next.js, Vite, Tailwind CSS, responsive web design",
-  },
-  {
-    title: "Backend & databases",
-    description: "Laravel, MySQL, PostgreSQL, Supabase, authentication, role-based access control",
-  },
-  {
-    title: "CMS, e-commerce & mobile",
-    description: "WordPress (Breakdance, Elementor), Shopify Liquid, Framer, Wix, Flutter",
-  },
-  {
-    title: "Tools & deployment",
-    description: "Git, GitHub, Docker, OrbStack, SSH, cPanel, phpMyAdmin, Cloudflare, Railway, Netlify, Vercel",
-  },
-  {
-    title: "Testing & delivery",
-    description: "Debugging, functional testing, cross-device testing, user acceptance testing and Vitest. Familiar with Agile and Scrum workflows.",
-  },
+  { title: "Programming", description: "C#, TypeScript, JavaScript, PHP, SQL, Python, HTML5, CSS3" },
+  { title: "Frontend", description: "React, Angular, Next.js, Vite, Tailwind CSS, responsive design, Progressive Web Apps (PWA)" },
+  { title: "Backend & databases", description: ".NET 10, ASP.NET Core, Entity Framework Core, Laravel, SQL Server, MySQL, PostgreSQL, Supabase" },
+  { title: "APIs & AI", description: "REST APIs, Google Gemini API, Supabase Edge Functions, structured JSON responses" },
+  { title: "CMS, e-commerce & mobile", description: "Shopify Plus, Liquid, WordPress (Breakdance, Elementor), Framer, Wix, Flutter" },
+  { title: "Testing & deployment", description: "Vitest, Playwright, Git, GitHub, Docker, SSH, Cloudflare Pages, Railway, Vercel" },
 ];
 export function TechnologyStrip() {
   const [paused, setPaused] = useState(false);
   return (
     <div
       className="tech-marquee"
-      aria-label="Shopify, Framer, WordPress, React, Next.js, JavaScript and Laravel"
+      role="group"
+      aria-label={skills.map(({ name }) => name).join(", ")}
     >
       <div
         className="tech-track"
@@ -77,10 +52,8 @@ export function TechnologyStrip() {
       >
         {[0, 1, 2].map((copy) => (
           <div className="tech-group" key={copy}>
-            {skills
-              .filter((_, i) => [0, 1, 2, 5, 6, 7, 10].includes(i))
-              .map(({ name, Icon, color }) => (
-                <div className="tech-tile" key={name}>
+            {skills.map(({ name, Icon, color }) => (
+                <div className="tech-tile" key={name} title={name}>
                   <Icon style={{ color }} />
                 </div>
               ))}
@@ -107,7 +80,7 @@ export default function Skills() {
         <div className="section-heading">
           <span className="eyebrow">Tech stack</span>
           <h2>Tools I build with.</h2>
-          <p>Platforms and languages I’ve used in client work, previous roles and academic projects.</p>
+          <p>Technologies I use for client websites, independent applications and academic projects.</p>
         </div>
         <dl className="skill-groups">
           {skillGroups.map(({ title, description }) => (

@@ -21,7 +21,7 @@ export default function Home() {
             Hi, I’m Afiq Haikal, a web developer and Computer Science graduate based in Petaling Jaya. I build web applications, business websites and e-commerce storefronts using React, Laravel, Shopify and WordPress.
           </p>
           <p className="hero-intro">
-            My work covers frontend and backend development, deployment and troubleshooting. I’m currently developing a badminton club management application with React, TypeScript, Supabase and PostgreSQL and am open to Web Developer or Junior Software Developer/Engineer opportunities.
+            My latest projects include an installable badminton club app with Google Gemini and an IT help desk built with C#, ASP.NET Core and Angular.
           </p>
           <div className="button-row">
             <Link href="#projects" className="button button-outline">
