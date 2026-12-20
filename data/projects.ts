@@ -18,6 +18,7 @@ export type Project = {
 const projectEntries: Project[] = [
   {
     slug: "bjbc",
+    image: "/projects/bjbc.webp",
     name: "BJBC",
     category: "Badminton club website & admin dashboard",
     stack: ["React", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL", "Gemini API", "Cloudflare Pages"],
@@ -41,6 +42,8 @@ const projectEntries: Project[] = [
   },
   {
     slug: "deskflow",
+    image: "/projects/deskflow.webp",
+    imageNote: "Admin dashboard · Demo data",
     name: "DeskFlow",
     category: "IT support ticket management",
     stack: ["C#", ".NET 10", "ASP.NET Core", "Angular", "TypeScript", "Entity Framework Core", "SQL Server"],

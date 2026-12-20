@@ -3,11 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Skills, { TechnologyStrip } from "@/components/Skills";
 import ProjectCard from "@/components/ProjectCard";
-import { featuredProjects } from "@/data/projects";
+import { featuredProjects, projects } from "@/data/projects";
 import Experience from "@/components/Experience";
 import Contact from "@/components/Contact";
 import Reveal from "@/components/Reveal";
 export default function Home() {
+  const remainingProjects = projects.length - featuredProjects.length;
   return (
     <>
       <section id="home" className="container hero">
@@ -70,7 +71,7 @@ export default function Home() {
           </div>
           <div className="section-action">
             <Link href="/projects" className="button button-outline">
-              Explore all projects <FiArrowUpRight className="inline-icon" aria-hidden="true" focusable="false" />
+              Explore all projects{remainingProjects > 0 && ` (${remainingProjects} more)`} <FiArrowUpRight className="inline-icon" aria-hidden="true" focusable="false" />
             </Link>
           </div>
         </div>

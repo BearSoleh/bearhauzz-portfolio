@@ -280,7 +280,8 @@ h4 {
   display: grid;
   place-items: center;
 }
-.tech-tile svg {
+.tech-tile svg,
+.tech-tile img {
   width: 39px;
   height: 39px;
 }

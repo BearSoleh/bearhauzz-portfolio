@@ -1,16 +1,24 @@
 "use client";
+import Image from "next/image";
 import { FiPlay, FiPause } from "react-icons/fi";
 import { useState } from "react";
 import { TbBrandCSharp } from "react-icons/tb";
 import { RiGeminiFill } from "react-icons/ri";
 import {
-  SiAngular, SiCloudflare, SiDocker, SiDotnet, SiFlutter, SiFramer,
+  SiAngular, SiClaude, SiCloudflare, SiDocker, SiDotnet, SiFlutter, SiFramer,
   SiJavascript, SiLaravel, SiMysql, SiNextdotjs, SiPostgresql, SiReact,
   SiShopify, SiSupabase, SiTypescript, SiWordpress,
 } from "react-icons/si";
 
+// Codex artwork from @lobehub/icons-static-svg (MIT).
+function CodexIcon() {
+  return <Image src="/codex.svg" width={39} height={39} alt="" unoptimized />;
+}
+
 const skills = [
   { name: "React", Icon: SiReact, color: "#087ea4" },
+  { name: "Codex", Icon: CodexIcon, color: "#3941ff" },
+  { name: "Claude", Icon: SiClaude, color: "#d97757" },
   { name: "C#", Icon: TbBrandCSharp, color: "#69279c" },
   { name: ".NET", Icon: SiDotnet, color: "#512bd4" },
   { name: "Angular", Icon: SiAngular, color: "#d31449" },
@@ -33,7 +41,7 @@ const skillGroups = [
   { title: "Programming", description: "C#, TypeScript, JavaScript, PHP, SQL, Python, HTML5, CSS3" },
   { title: "Frontend", description: "React, Angular, Next.js, Vite, Tailwind CSS, responsive design, Progressive Web Apps (PWA)" },
   { title: "Backend & databases", description: ".NET 10, ASP.NET Core, Entity Framework Core, Laravel, SQL Server, MySQL, PostgreSQL, Supabase" },
-  { title: "APIs & AI", description: "REST APIs, Google Gemini API, Supabase Edge Functions, structured JSON responses" },
+  { title: "APIs & AI", description: "Google Gemini API, REST APIs, Supabase Edge Functions, structured JSON responses, OpenAI Codex, Claude" },
   { title: "CMS, e-commerce & mobile", description: "Shopify Plus, Liquid, WordPress (Breakdance, Elementor), Framer, Wix, Flutter" },
   { title: "Testing & deployment", description: "Vitest, Playwright, Git, GitHub, Docker, SSH, Cloudflare Pages, Railway, Vercel" },
 ];
@@ -90,7 +98,7 @@ export default function Skills() {
             </div>
           ))}
         </dl>
-        <p className="skills-support">AI-assisted development: Codex and Claude for code editing, debugging and local testing.</p>
+        <p className="skills-support">I use Codex and Claude to edit, debug and test code. In BJBC, Gemini turns session data into bilingual updates.</p>
       </div>
     </section>
   );
