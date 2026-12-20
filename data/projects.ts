@@ -64,6 +64,29 @@ const projectEntries: Project[] = [
     agency: "Independent learning project",
   },
   {
+    slug: "cpm-portfolio-demo",
+    name: "CPM Portfolio Demo",
+    category: "Mobile & web application demo",
+    stack: ["Flutter", "Dart", "Material"],
+    status: "Portfolio demo",
+    image: "/projects/cpm-portfolio-demo.webp",
+    imageNote: "Flutter web demo with fictional catalogue data",
+    summary:
+      "I built a standalone Flutter demo inspired by the CPM mobile app, with job search, training courses, an industry directory and a simulated shop.",
+    role: "Flutter development, interface design & testing",
+    challenge:
+      "Make the main workflows easy to explore on phones and desktop using fictional records and self-contained interactions.",
+    contributions: [
+      "Built responsive navigation for jobs, courses, the directory, the shop and reading resources.",
+      "Implemented filtering, bookmarks, simulated applications and enrolments, and a cart with a simulated checkout.",
+      "Used shared local state to keep saved items and completed actions consistent across screens.",
+      "Validated the demo with 18 state and widget tests and built it for the web.",
+    ],
+    outcome:
+      "Delivered a responsive Flutter demo with fictional data and simulated actions that runs without an account or backend.",
+    agency: "Independent portfolio demo",
+  },
+  {
     slug: "bearhauzz",
     name: "BearHauzz Portfolio",
     category: "Personal portfolio",
@@ -353,6 +376,7 @@ const projectEntries: Project[] = [
 const featuredSlugs = [
   "bjbc",
   "deskflow",
+  "cpm-portfolio-demo",
   "bearhauzz",
   "campussphere",
   "mypath",

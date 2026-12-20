@@ -25,7 +25,7 @@ The exports at the bottom control selection:
 - `featuredProjects` resolves the explicit `featuredSlugs` list in its declared order.
 - `projects` puts the featured entries first, then includes every remaining entry from `projectEntries`.
 
-Currently this produces **13** case studies and **6** homepage projects: BJBC, Portfolio, CampusSphere, MyPATH, Vastiq and GoViral Lab. Adding an `agency` label removes a project from the group that receives the contract-status note; homepage selection is independent. BJBC has an independent-project context, an In development status and no demo URL or screenshot supplied.
+Currently this produces **15** case studies and **8** homepage projects. BJBC, DeskFlow and CPM Portfolio Demo lead the featured selection. The contract-status note applies to entries without an `agency` label. Homepage selection uses the explicit featured-project list.
 
 Featured-slug order controls the homepage and the start of the project index; remaining entries retain their source order. Exported project order also controls the circular “Next project” link. Choose unique slugs; known paths are generated from that same array. Page-specific titles and descriptions come from the selected entry.
 
@@ -71,7 +71,7 @@ Use real captures when refreshing documentation. Update the date and alt text wh
 
 The website serves [public/resume.pdf](../public/resume.pdf). [ResumeSection.tsx](../components/ResumeSection.tsx) supplies download/view links; contact links also reference that path.
 
-The current published PDF is the user-supplied resume from 30 October 2026. It is authoritative and is copied unchanged. The optional legacy [Python script](../scripts/generate_resume.py) generates an earlier resume draft and does not reproduce the current supplied PDF. It requires Python and ReportLab, separately from the npm app:
+The published two-page resume includes CPM Portfolio Demo and the six technology groups from the homepage. The optional legacy [Python script](../scripts/generate_resume.py) generates an earlier resume draft and does not reproduce the current supplied PDF. It requires Python and ReportLab, separately from the npm app:
 
 ```bash
 python -m pip install reportlab

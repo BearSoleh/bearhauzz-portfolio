@@ -9,7 +9,7 @@ Afiq Haikal's personal portfolio, built with Next.js App Router, React and TypeS
 ## Features
 
 - A homepage with skills, selected work, experience, working approach and contact links.
-- Thirteen project case studies covering independent applications, personal, academic, client and previous-role work; six are featured on the homepage.
+- Fifteen project case studies covering independent applications, personal, academic, client and previous-role work; eight are featured on the homepage.
 - Resume-aligned skill groups covering programming, frontend, backend, platforms, deployment and testing.
 - Project pages with contribution summaries, technology stacks, outcomes and page-specific metadata.
 - A six-item creative gallery with a native modal image viewer.
@@ -17,7 +17,7 @@ Afiq Haikal's personal portfolio, built with Next.js App Router, React and TypeS
 
 The seven GoViral Lab case studies record contributions and project status at the end of the contract on **9 October 2026**. Live sites, client review, unpublished themes and development previews retain distinct labels; the Janine thumbnail is a Framer design preview. Client source code is not included or assumed to be public.
 
-The homepage and project index lead with BJBC, BearHauzz Portfolio, CampusSphere, MyPATH, VASTIQ Solutions and GoViral Lab. BJBC is an independent application in development with no published demo URL or screenshot supplied. Its text cover uses the existing fallback. All other projects remain available on the project index.
+The homepage and project index lead with BJBC, DeskFlow and CPM Portfolio Demo. The featured selection also includes BearHauzz Portfolio, CampusSphere, MyPATH, VASTIQ Solutions and GoViral Lab.
 
 ## Tech stack
 
@@ -97,7 +97,7 @@ npm start
 
 ## Technical highlights
 
-**Shared content across routes.** The same `Project` model and array drive cards, case studies and metadata. The homepage selects the portfolio plus the seven entries without an `agency` label; the index displays all twelve. The [maintenance guide](docs/MAINTENANCE.md#project-content-and-selection) explains this selection rule.
+**Shared content across routes.** The same `Project` model and array drive cards, case studies and metadata. The homepage uses the explicit featured-project list, and the index displays all fifteen. The [maintenance guide](docs/MAINTENANCE.md#project-content-and-selection) explains this selection rule.
 
 **Responsive media and layout.** Custom CSS adjusts grids, typography and spacing at 700px and 900px breakpoints. Images use `next/image` with responsive sizing; WebP copies reduce the transfer size of client and creative thumbnails. Inter and Manrope are configured with `next/font/google` and self-hosted by Next.js after download.
 

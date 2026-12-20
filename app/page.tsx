@@ -134,7 +134,7 @@ export default function Home() {
               I’m a Computer Science graduate in Netcentric Computing from UiTM Arau with experience across web applications, client websites and e-commerce storefronts. My work spans frontend and backend development, deployment, website recovery and collaboration with clients and cross-functional teams.
             </p>
             <p>
-              I built BJBC, a badminton club website with a private admin dashboard that uses Gemini to draft updates in English and Bahasa Melayu. To learn C# and .NET, I built DeskFlow, an IT help desk with an Angular frontend and a SQL Server database.
+              I built BJBC, a badminton club website with a private admin dashboard that uses Gemini to draft updates in English and Bahasa Melayu. To learn C# and .NET, I built DeskFlow, an IT help desk with an Angular frontend and a SQL Server database. I also built a Flutter demo inspired by the CPM mobile app. My final-year project, CampusSphere, was evaluated through user acceptance testing with 33 participants.
             </p>
             <div className="education">
               <span className="eyebrow">Education</span>
